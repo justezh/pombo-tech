@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" width="360" height="96" role="img" aria-label="Pombo Tech - loja de periféricos e hardware">
+  <defs>
+    <filter id="dripShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="2" dy="3" stdDeviation="1.5" flood-color="#000000" flood-opacity="0.85"/>
+    </filter>
+  </defs>
+  <path d="M18 74 C95 66, 240 64, 342 71 C315 78, 175 81, 28 80 Z" fill="#6410C9"/>
+  <path d="M62 77 L62 90 C62 93, 67 93, 67 90 L67 77 Z" fill="#6410C9"/>
+  <path d="M148 76 L148 87 C148 90, 152 90, 152 87 L152 76 Z" fill="#6410C9"/>
+  <path d="M276 74 L276 92 C276 95, 281 95, 281 92 L281 74 Z" fill="#6410C9"/>
+  <g filter="url(#dripShadow)" transform="skewX(-7)">
+    <text x="24" y="57" font-family="'Impact', 'Arial Black', sans-serif" font-weight="900" font-size="48" letter-spacing="1.5" fill="#6410C9" stroke="#FFFFFF" stroke-width="1.2">Pombo</text>
+    <rect x="40" y="56" width="4" height="12" rx="2" fill="#6410C9"/>
+    <rect x="118" y="56" width="3.5" height="10" rx="1.7" fill="#6410C9"/>
+  </g>
+  <g filter="url(#dripShadow)" transform="skewX(-7)">
+    <text x="198" y="57" font-family="'Impact', 'Arial Black', sans-serif" font-weight="900" font-size="48" letter-spacing="1.5" fill="#FFFFFF" stroke="#111111" stroke-width="1.5">Tech</text>
+    <rect x="216" y="56" width="4" height="13" rx="2" fill="#FFFFFF"/>
+    <rect x="294" y="56" width="3.5" height="9" rx="1.7" fill="#FFFFFF"/>
+  </g>
+</svg>
